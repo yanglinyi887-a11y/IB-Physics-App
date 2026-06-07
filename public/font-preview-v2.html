@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Font Preview v2</title>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=general-sans@400,500,600&f[]=clash-display@400,500,600&f[]=cabinet-grotesk@400,500,700&f[]=switzer@400,500,600&f[]=supreme@400,500,700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0a0a; color: #fff; font-family: system-ui; padding: 40px; }
+  h1 { font-size: 14px; color: #555; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 32px; }
+  .grid { display: flex; flex-direction: column; gap: 24px; }
+  .card {
+    background: #111; border: 1px solid #222; border-radius: 16px;
+    padding: 32px 36px; transition: border-color 0.2s;
+  }
+  .card:hover { border-color: #555; }
+  .card .name {
+    font-size: 11px; color: #666; text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 16px; font-family: system-ui;
+  }
+  .card .sample-lg { font-size: 28px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .card .sample-sm { font-size: 15px; font-weight: 400; color: #999; }
+  .card .sample-xs { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; color: #555; margin-top: 10px; }
+
+  .f1 { font-family: "Satoshi", sans-serif; }
+  .f2 { font-family: "General Sans", sans-serif; }
+  .f3 { font-family: "Clash Display", sans-serif; }
+  .f4 { font-family: "Cabinet Grotesk", sans-serif; }
+  .f5 { font-family: "Switzer", sans-serif; }
+  .f6 { font-family: "Supreme", sans-serif; }
+</style>
+</head>
+<body>
+<h1>Fontshare Premium — Physics IA</h1>
+<div class="grid">
+  <div class="card"><div class="name">Satoshi</div>
+    <div class="sample-lg f1">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f1">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f1">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">General Sans</div>
+    <div class="sample-lg f2">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f2">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f2">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Clash Display</div>
+    <div class="sample-lg f3">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f3">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f3">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Cabinet Grotesk</div>
+    <div class="sample-lg f4">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f4">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f4">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Switzer</div>
+    <div class="sample-lg f5">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f5">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f5">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Supreme</div>
+    <div class="sample-lg f6">Physics IA — From topic to draft.</div>
+    <div class="sample-sm f6">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample-xs f6">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+</div>
+</body>
+</html>

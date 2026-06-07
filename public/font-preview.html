@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Font Preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:opsz,wght@9..40,100..1000&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Geist:wght@100..900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0a0a; color: #fff; font-family: system-ui; padding: 40px; }
+  h1 { font-size: 14px; color: #555; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 32px; }
+  .grid { display: flex; flex-direction: column; gap: 24px; }
+  .card {
+    background: #111; border: 1px solid #222; border-radius: 16px;
+    padding: 32px 36px; transition: border-color 0.2s;
+  }
+  .card:hover { border-color: #444; }
+  .card .name {
+    font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 16px; font-family: system-ui;
+  }
+  .card .sample { margin-bottom: 12px; }
+  .card .sample-lg { font-size: 28px; font-weight: 500; letter-spacing: -0.02em; }
+  .card .sample-sm { font-size: 15px; font-weight: 400; color: #999; }
+  .card .sample-xs { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: #666; margin-top: 8px; }
+  .f-inter { font-family: "Inter", sans-serif; }
+  .f-space { font-family: "Space Grotesk", sans-serif; }
+  .f-dm { font-family: "DM Sans", sans-serif; }
+  .f-jakarta { font-family: "Plus Jakarta Sans", sans-serif; }
+  .f-geist { font-family: "Geist", sans-serif; }
+</style>
+</head>
+<body>
+<h1>Font Comparison — Physics IA</h1>
+<div class="grid">
+  <div class="card"><div class="name">Current: Inter</div>
+    <div class="sample sample-lg f-inter">Physics IA — From topic to draft.</div>
+    <div class="sample sample-sm f-inter">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample sample-xs f-inter">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Space Grotesk</div>
+    <div class="sample sample-lg f-space">Physics IA — From topic to draft.</div>
+    <div class="sample sample-sm f-space">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample sample-xs f-space">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">DM Sans</div>
+    <div class="sample sample-lg f-dm">Physics IA — From topic to draft.</div>
+    <div class="sample sample-sm f-dm">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample sample-xs f-dm">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Plus Jakarta Sans</div>
+    <div class="sample sample-lg f-jakarta">Physics IA — From topic to draft.</div>
+    <div class="sample sample-sm f-jakarta">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample sample-xs f-jakarta">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+  <div class="card"><div class="name">Geist (by Vercel)</div>
+    <div class="sample sample-lg f-geist">Physics IA — From topic to draft.</div>
+    <div class="sample sample-sm f-geist">Your IB Physics Internal Assessment Coach. Precision, clarity, confidence.</div>
+    <div class="sample sample-xs f-geist">LOG IN · REGISTER · FORGOT PASSWORD</div>
+  </div>
+</div>
+</body>
+</html>
